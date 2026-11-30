@@ -547,6 +547,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [wox](https://github.com/Wox-launcher/Wox) - 一款国产开源免费的软件快捷启动工具。
 - [winget-cli](https://github.com/microsoft/winget-cli) - 微软官方也为 Windows 系统发布了一款名为 Winget 的软件包管理工具。
 - [rustdesk](https://github.com/rustdesk/rustdesk/releases) - 基于 Rust 编写的开源远程桌面客户端软件。
+- [Clipboard](https://github.com/muutot/Clipboard) - 本地优先的跨平台剪贴板管理器，支持中文全文搜索与离线 OCR。
 - [APIJSON](https://github.com/Tencent/APIJSON) - APIJSON 是一种专为 API 而生的 JSON 网络传输协议 以及 基于这套协议实现的 ORM 库。
 - [JSONConverter](https://github.com/DevYao/JSONConverter) - JSONConverter 是 MAC 上 iOS / Flutter / Android / Server 等开发的辅助工具，可以快速的格式化 JSON 数据并转换生成对应的模型类属性。
 - [towxml](www.github.com/sbfkcel/towxml) - Towxml  是一个可将 HTML 、 Markdown 转为微信小程序 WXML (WeiXin Markup Language)的渲染库。 用于解决在微信小程序中 Markdown 、 HTML 不能直接渲染的问题。
