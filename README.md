@@ -513,6 +513,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [z](https://github.com/rupa/z) - 该工具可以让你快速地在文件目录之间跳转。
 - [fzf](https://github.com/junegunn/fzf) - fuzzy finder，命令行模糊查找器。
 - [fd](https://github.com/sharkdp/fd) - 类似于系统自带的 `find` 命令，但使用起来更简单。
+- [GitScope](https://github.com/Feynman-13/gitscope) - 零依赖命令行工具，把任意 Git 仓库转换为可离线打开的交互式 HTML 地图（语言分布、提交时间线、贡献者榜、文件树图），并生成可分享的 SVG 海报。
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - 列斯与 grep 但是更好的升级版的 grep 工具。
 - [glances](https://nicolargo.github.io/glances/) - 好用的系统监控工具。
 - [htop](https://hisham.hm/htop/) - 好用的系统监控工具。
