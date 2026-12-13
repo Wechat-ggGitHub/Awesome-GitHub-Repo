@@ -126,6 +126,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [claude-howto](https://github.com/luongnv89/claude-howto) - Claude Code 快速上手教程。
 - [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) - Karpathy 风格 AI 编程规范。
 - [agentmemory](https://github.com/rohitg00/agentmemory) - AI 编码 Agent 的持久化记忆方案，基于真实 benchmark。
+- [Hithink-Tech-Org/ThsFund-Skill](https://github.com/Hithink-Tech-Org/ThsFund-Skill) - 同花顺爱基金官方开源的场外基金持仓分析与交易 Agent Skill，支持 Claude Code / Cursor / Codex；提供只读持仓体检、`<7 天 1.5%` 惩罚性赎回费自动预警，以及同花顺钱包大部分场外基金 0 折免申购费下单（内置强制二次确认与单笔限额护栏）。
 
 ### AI 工具
 
