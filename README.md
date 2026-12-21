@@ -291,6 +291,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [Windows10Debloater](https://github.com/Sycnex/Windows10Debloater) - 一个脚本用来删除 Windows 预安装的不必要的应用程序。
 - [FileCodeBox](https://github.com/vastsa/FileCodeBox) - 文件快递柜，接收方无需注册登录，输入口令即可提取文件。
 - [IPTV](https://github.com/iptv-org/iptv) - 全球 IPTV 直播源大集合，收录来自世界各地的电视频道链接，按国家和地区分类整理，持续更新维护，是打造个人电视直播系统的必备资源。
+- [猫窝 Meow](https://github.com/upchr/meow) - 跨端影视客户端（GPL-3.0），手机、电脑、电视、NAS 同源同进度；自带片库海报墙、弹幕、直播与投屏，可导入 TVBox / Fongmi / CatVod 源包与 drpy / Python / Park 等扩展源，站点配置由用户自行导入。
 - [illa-helper](https://github.com/xiao-zaiyi/illa-helper) - 浸入式学语言助手，浏览器插件通过 AI 智能将网页词语替换为目标语言词汇，支持 20+ 语言、音标显示、双 TTS 语音合成和交互式悬浮框。
 - [Ech0](https://github.com/lin-snow/Ech0) - 面向个人的轻量级联邦发布平台，支持 ActivityPub 协议，内存占用不到 15MB，支持 RSS 订阅、零干扰 Markdown 写作和一键备份恢复。
 - [vRain](https://github.com/shanleiguang/vRain) - 中文古籍刻本风格直排电子书制作工具，以刻本形式之美复刻经典，支持诗经、楚辞、史记等古籍，带来沉浸式优雅阅读体验。
