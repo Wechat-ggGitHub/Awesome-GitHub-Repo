@@ -132,6 +132,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [AiToEarn](https://github.com/yikart/AiToEarn) - 基于 AI 驱动的全平台社交媒体管理与内容分发工具，支持抖音、小红书、B站、TikTok、YouTube 等多平台一键发布，具备 AI 内容生成、内容日历管理、数据分析与趋势挖掘等功能。
 - [CodexBar](https://github.com/steipete/CodexBar) - macOS 菜单栏小工具，监控 OpenAI Codex、Claude Code、Gemini、Copilot 等 AI 服务的使用量，随时查看配额剩余和重置时间。
 - [claude-relay-service](https://github.com/Wei-Shaw/claude-relay-service) - 开源的 Claude Code 镜像服务，解决地区限制问题，支持自建服务直连 Anthropic API，数据安全可控。
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议。支持 OpenAI 与 Anthropic 兼容及跨协议转换、多上游密钥池与自动故障转移、按模型计费与预付余额结算，可用 Docker 部署。
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - AI 驱动的看板管理工具，结合自然语言处理实现智能任务分配、优先级排序和进度追踪，提升团队协作效率。
 - [Claude Code Templates](https://github.com/davila7/claude-code-templates) - Claude Code 使用模板和最佳实践集合，包含各类场景的 Prompt 模板、工作流配置和示例代码。
 - [OpenChatBI](https://github.com/zhongyu09/openchatbi) - 基于大语言模型的智能数据分析 Agent，用自然语言直接查询、分析和生成报告，集成 LangGraph 和 LangChain 实现 Text2SQL 和数据分析自动化。
