@@ -300,6 +300,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [OrcaSlicer-bambulab](https://github.com/FULU-Foundation/OrcaSlicer-bambulab) - Bambu Lab 3D 打印切片器定制版，3 天 3300 Star。
 - [Supersplat](https://github.com/playcanvas/supersplat) - 浏览器端 3D 高斯溅射编辑器。
 - [zero-native](https://github.com/vercel-labs/zero-native) - Vercel 出品，用 Zig+Web UI 构建原生桌面和移动应用。
+- [GPT_Watch](https://github.com/ctcrst/GPT_Watch) - 在浏览器里拆解 3D 机械表，转动表冠，逐齿观察上弦和止逆机构。
 
 ### 开源游戏
 
