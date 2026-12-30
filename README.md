@@ -126,6 +126,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [claude-howto](https://github.com/luongnv89/claude-howto) - Claude Code 快速上手教程。
 - [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) - Karpathy 风格 AI 编程规范。
 - [agentmemory](https://github.com/rohitg00/agentmemory) - AI 编码 Agent 的持久化记忆方案，基于真实 benchmark。
+- [ecommerce-image-video-preflight-checklist](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist) - MIT 开源的电商商品图与短视频上架前质检清单及 4 份标准化 Agent Skills（`SKILL.md`），涵盖白底 RGB 255 检测、超长详情图避字切片、XMP/ICC/EXIF 色彩核验与 9:16 视频安全区，配套 7 款免登录零上传纯浏览器本地工具。
 
 ### AI 工具
 
