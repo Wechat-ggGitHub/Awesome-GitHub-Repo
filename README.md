@@ -488,6 +488,7 @@ Awesome GitHub Repo 会收集整理 GitHub 上高质量、有趣的开源项目�
 - [SystemInformer](https://github.com/winsiderss/systeminformer) - 免安装 Windows 系统监控工具。
 - [MasterDnsVPN](https://github.com/masterking32/MasterDnsVPN) - 高级 DNS 隧道 VPN，抗审查利器。
 - [a-stock-data](https://github.com/simonlin1212/a-stock-data) - A 股全栈数据工具包，6 层架构 15 个端点 7 个数据源。
+- [amazon-vat-auditor](https://github.com/ldc861117/amazon-vat-auditor-site) - 面向亚马逊欧洲与英国站卖家的缺票 VAT 审计 Chrome 扩展与合规套件，支持 § 14 UStG 电子发票/ZUGFeRD 预检、催票跟进及批量 PDF 打包与 4 表 Excel 对账导出（含 107 项官方 Release 审计工具包）。
 
 ### Docker工具
 
